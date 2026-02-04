@@ -1,0 +1,41 @@
+body{
+    background-color: black;
+}
+ section{
+    text-align: center;
+    width:400px ;
+    height:600px ;
+    color:  hsl(0, 0%, 100%);
+    background-color: hsl(0, 0%, 12%);
+    position: absolute;
+    top:50%;
+    left:50%;
+    transform: translate(-50%,-50%);
+    padding: 15px 20px;
+ 
+
+ }
+  img{
+  
+    width: 90px;
+    border-radius: 50%;
+  }
+  .par1{
+    font-size:x-large ;
+  }
+  .par2{
+    opacity: 0.6;
+  }
+
+ .yel{
+    color:  hsl(75, 94%, 57%);
+ }
+  section div{
+    background-color: hsl(0, 0%, 20%);
+    border-radius: 10px;
+    margin-top: 18px;
+    height: 55px;
+  }
+  h4{
+    padding-top: 15px;
+  }

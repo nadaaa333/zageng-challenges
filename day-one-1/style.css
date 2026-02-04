@@ -1,0 +1,147 @@
+
+ .sec1{
+   width: 300px;
+   height: 365px;
+   background:linear-gradient( hsla(256, 72%, 46%, 1), hsl(241, 81%, 54%));
+     border-radius: 8%;
+     position: relative;
+     z-index: 1;
+     margin-top: 170px;
+     top: 1px;
+     right: -350px;
+     display: flex;
+     flex-direction: column;
+     text-align: center;
+     align-items: center;
+     padding-top: 20px;
+     color: white;
+  }
+  .par1{
+    opacity: 0.4;
+    font-size: large;
+  }
+  .cir{
+    width: 150px;
+    height:150px;
+    border-radius: 50%;
+    background: linear-gradient(hsla(256, 72%, 46%, 1),hsla(241, 72%, 46%, 0));
+    display: flex;
+    flex-direction: column;
+    justify-self: center;
+  padding-top: 30px;
+   
+    }
+
+  b{
+    font-size:50px;
+  }
+
+  .hunder{
+    opacity: 0.4;
+  }
+
+.great{
+   font-size: 30px;
+}
+
+.par2{
+    opacity: 0.6;
+}
+
+
+
+
+
+.sec2{
+       width: 20%;
+    height: 52%;
+     border-radius: 8%;
+    background-color:white;
+    position: absolute;
+    top:50%;
+    left:50%;
+    transform: translate(-50%, -50%);
+    border-radius: 8%;
+   padding-left: 200px;
+  
+  
+}
+body{
+    background-color: hsl(221, 100%, 96%)
+   
+}
+ .con-Reaction{
+    gap:27%;
+    background-color: hsl(0, 71%, 92%);
+    gap:27%;
+    margin-bottom: 10px;
+    width: 80%;
+
+ }
+  
+  .con-Memory{
+     gap:27%;
+      background-color: hsl(39, 98%, 80%);   
+       margin-bottom: 10px;
+        width: 80%;
+   }
+
+   
+ .con-Verbal{
+    gap:30%;
+    background-color:hsl(166, 40%, 88%); 
+     margin-bottom: 10px;
+     width: 80%;
+ }
+
+  .con-Visual{
+     gap:30%;
+  background-color :hsl(236, 100%, 95%);
+   margin-bottom: 10px;
+        width: 80%;
+ }
+
+ img{
+   padding-right: 7%;
+ }
+div {
+ display: flex;
+ border-radius: 11px;
+
+}
+
+.Reaction{
+    color: hsl(0, 100%, 67%);
+}
+.Memory{
+    color: hsl(39, 100%, 56%);
+}
+.Verbal{
+    color: hsl(166, 100%, 37%);
+}
+.Visual{
+    color:hsl(234, 85%, 45%)
+}
+
+#num-100{
+    opacity:0.5;
+}
+#num{
+    color:rgb(35, 35, 74);
+}
+
+
+
+ button{
+    width: 80%;
+    height: 40px;
+    padding-left: 70px; 
+    padding-right:100px;
+    color: white;
+    background-color:hsl(224, 30%, 27%);
+    border-radius: 20px;
+    margin-top: 7%;
+    margin-right: 60%
+ }
+
+ 
