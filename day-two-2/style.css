@@ -1,0 +1,61 @@
+
+body{
+background:linear-gradient(hsl(225, 100%, 98%),hsl(225, 100%, 94%));
+  display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+}
+section{
+    width: 400px;
+    height: 600px;
+    border-radius: 15px;
+    background-color: white;
+     
+}
+h1,#par1{
+      text-align: center; 
+}
+#img1{
+    width: 100%;
+      border-radius: 15px;
+}
+h1,b{
+    color:hsl(223, 47%, 23%);
+}
+#par,#year,#but2{
+ color: hsl(224, 23%, 55%)
+}
+ .mus{
+    display: flex;
+    justify-content: space-between;
+    background-color: hsl(225, 100%, 98%);
+   border-radius: 14px;
+  margin: 20px;
+  padding:10px 20px;
+ }
+  #but1{
+    width: 85%;
+    border: none;
+    height: 40px;
+    color: white;
+    background-color:  hsl(245, 75%, 52%);
+    font-weight: bold;
+    border-radius: 10px;
+    margin-left: 25px;
+    box-shadow:0 30px 40px hsl(225, 63%, 84%);
+    
+    
+  }
+  #but2{
+    display: block;
+   border: none;
+   background:none;
+    font-weight: bold;
+    margin:40px 130px
+
+  }
+ :active #but1{
+    background-color: hsl(245, 60%, 63%);
+ }
